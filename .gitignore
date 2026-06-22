@@ -1,0 +1,17 @@
+# Environments
+.env
+.venv/
+venv/
+
+# Node/Next.js
+node_modules/
+.next/
+out/
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
